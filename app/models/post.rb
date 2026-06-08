@@ -1,3 +1,3 @@
-class Post < ApplicationRecord
-  belongs_to :user
+class User < ApplicationRecord
+  has_many :posts
 end
